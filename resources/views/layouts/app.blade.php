@@ -15,13 +15,13 @@
 <body class="bg-slate-950 text-slate-100">
     <div class="min-h-screen lg:flex">
         <aside class="hidden w-64 flex-col gap-8 border-r border-slate-800 bg-slate-900/70 p-6 lg:flex">
-            <div class="flex items-center gap-3 font-semibold">
+            <a class="flex items-center gap-3 font-semibold hover:text-white" href="{{ route('tasks.index') }}">
                 <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-blue-600 text-white">L</div>
                 <div>
                     <div>TODO APP</div>
                     <div class="text-xs text-slate-400">Student dashboard</div>
                 </div>
-            </div>
+            </a>
 
             <div class="space-y-6">
                 <div class="space-y-2">
